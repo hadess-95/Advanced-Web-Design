@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h2>WOMEN'S PRODUCTS</h2>
+
+            <nav>
+                <a href="#">All</a>
+                <a href="#">Clothings</a>
+                <a href="#">Bags</a>
+                <a href="#">Shoes</a>
+                <a href="#">Watches</a>
+                <a href="#">Googles</a>
+            </nav>
+        </div>
+
+        <div class="content">
+
+            <div class="products">
+
+                <div class="product">
+                    <img src="image/bag.jpg" alt="Women bag">
+
+                    <p class="name">Women Bags</p>
+                    <hr>
+
+                    <div class="price">
+                        <p>€100.00</p>
+                        <p><del>€50.00</del></p>
+                    </div>
+
+                    <button onclick="addToCart()">
+                        ADD TO CART
+                    </button>
+                </div>
+
+                <div class="product">
+                    <img src="image/glasses.jpg" alt="Women glasses">
+
+                    <p class="name">Google</p>
+                    <hr>
+
+                    <div class="price">
+                        <p>€25.00</p>
+                    </div>
+
+                    <button onclick="addToCart()">
+                        ADD TO CART
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="banner">
+                <h2>FOR WOMEN</h2>
+                <button onclick="viewAll()">VIEW ALL</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-bottom: 1px solid black;
+    padding: 0 15px;
+}
+
+.header h2 {
+    width: 32%;
+    font-size: 24px;
+    font-weight: normal;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #547380;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* Content */
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.products {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Product */
+.product {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+
+.product img {
+    width: 100%;
+    aspect-ratio: 7 / 10;
+    object-fit: cover;
+}
+
+.name {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.price {
+    font-weight: bold;
+    min-height: 60px;
+    padding-top: 10px;
+}
+
+.price p {
+    margin: 5px 0;
+}
+
+.product button {
+    display: block;
+    margin-left: auto;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Banner */
+.banner {
+    flex: 1;
+    min-width: 0;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.3),
+            rgba(0, 0, 0, 0.3)
+        ),
+        url("image/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h2 {
+    color: white;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.banner button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 20px 45px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}

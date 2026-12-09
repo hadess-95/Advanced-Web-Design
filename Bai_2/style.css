@@ -1,0 +1,123 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 55px;
+    font-weight: 900;
+    font-style: italic;
+    color: black;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Search and icons */
+.tools {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tools span {
+    cursor: pointer;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 10px 15px;
+}
+
+.search input {
+    width: 150px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Main content */
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.container h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.products {
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+/* Product card */
+.product {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+
+.product h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+.product p {
+    font-size: 16px;
+    margin: 15px 0 10px;
+}
+
+.product button {
+    background-color: white;
+    border: 1px solid #d4c34a;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background-color: #f5e9a9;
+}
