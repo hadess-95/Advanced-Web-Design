@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lưới ô vuông</title>
+  <style>
+    .square {
+      width: 20px;
+      height: 20px;
+      float: left;
+      border: 1px solid gray;
+      margin-left: 5px;
+      margin-bottom: 5px;
+      background-color: silver;
+    }
+
+    .do {
+      background-color: red;
+    }
+
+    .xuong-hang {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="Lưới 6 hàng, 11 cột, các hàng xám và đỏ xen kẽ">
+    <script>
+      for (var i = 0; i < 6; i++) {
+        for (var j = 0; j < 11; j++) {
+          if (i % 2 === 0) {
+            document.write('<div class="square"></div>');
+          } else {
+            document.write('<div class="square do"></div>');
+          }
+        }
+        document.write('<div class="xuong-hang"></div>');
+      }
+    </script>
+  </main>
+</body>
+</html>
