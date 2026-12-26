@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thời trang nam và nữ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css">
+</head>
+<body onload="listProducts()">
+    <div class="container-fluid" style="margin-top: 20px; margin-bottom: 20px;">
+        <h1>THỜI TRANG NAM</h1>
+        <div class="row" id="men"></div>
+    </div>
+
+    <div class="container-fluid" style="margin-top: 20px; margin-bottom: 20px;">
+        <h1>THỜI TRANG NỮ</h1>
+        <div class="row" id="woment"></div>
+    </div>
+
+    <template id="product-card">
+        <div class="col-12 col-sm-6 col-lg-3 mb-3">
+            <div class="card h-100">
+                <img class="card-img-top" style="height: 400px; object-fit: cover;" alt="">
+                <div class="card-body">
+                    <h5 class="card-title"></h5>
+                    <p class="card-text"></p>
+                    <button type="button" class="btn btn-primary" onclick="oder()">Đặt mua</button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="thoitrang.js"></script>
+    <script>
+        function listProducts() {
+            renderProducts("men", man);
+            renderProducts("woment", woment);
+        }
+
+        function renderProducts(id, products) {
+            const row = document.getElementById(id);
+            const template = document.getElementById("product-card");
+            row.replaceChildren();
+
+            for (const product of products) {
+                const card = template.content.cloneNode(true);
+                const image = card.querySelector("img");
+                image.alt = product.name;
+                image.onerror = function () {
+                    const message = document.createElement("div");
+                    message.className = "card-img-top bg-light text-muted d-flex align-items-center justify-content-center";
+                    message.style.height = image.style.height;
+                    message.textContent = "Không tải được ảnh";
+                    image.replaceWith(message);
+                };
+                image.src = product.image;
+                card.querySelector(".card-title").textContent = product.name;
+                card.querySelector(".card-text").textContent = product.price;
+                row.appendChild(card);
+            }
+        }
+
+        function oder() {
+            alert("Cảm ơn bạn đã đặt mua!");
+        }
+    </script>
+</body>
+</html>
